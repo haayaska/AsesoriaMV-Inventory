@@ -1,4 +1,6 @@
 import { BrowserRouter, NavLink, Navigate, Route, Routes } from 'react-router-dom'
+import { useAuth } from './contexts/AuthContext.jsx'
+import Auth from './pages/Auth.jsx'
 import Dashboard from './pages/Dashboard.jsx'
 import Products from './pages/Products.jsx'
 import Movements from './pages/Movements.jsx'
@@ -13,6 +15,19 @@ const navItems = [
 ]
 
 export default function App() {
+  const { session, loading } = useAuth()
+
+  // Esperamos a que se resuelva la sesión inicial antes de decidir qué mostrar.
+  if (loading) {
+    return <p className="auth-loading">Cargando…</p>
+  }
+
+  // Sin sesión: pantalla de autenticación (login / registro).
+  if (!session) {
+    return <Auth />
+  }
+
+  // Con sesión: router normal con las páginas de inventario.
   return (
     <BrowserRouter>
       <div className="app">

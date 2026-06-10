@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 56" width="200" height="56">
+  <!-- Logo provisional. Reemplaza este archivo (public/logo.svg) por el de tu empresa. -->
+  <rect x="2" y="10" width="36" height="36" rx="9" fill="#1a1a1a"/>
+  <rect x="11" y="19" width="8" height="8" rx="2" fill="#ffffff"/>
+  <rect x="21" y="19" width="8" height="8" rx="2" fill="#ffffff" opacity="0.6"/>
+  <rect x="11" y="29" width="8" height="8" rx="2" fill="#ffffff" opacity="0.6"/>
+  <rect x="21" y="29" width="8" height="8" rx="2" fill="#ffffff"/>
+  <text x="48" y="34" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#1a1a1a">Inventario MV</text>
+</svg>
